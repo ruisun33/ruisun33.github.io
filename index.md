@@ -14,7 +14,7 @@ links:
     url: "https://github.com/ruisun33"
   - name: "X"
     icon: "fa-brands fa-x-twitter"
-    url: "https://x.com/Rs33me"
+    url: "https://x.com/imruisun"
   - name: "LinkedIn"
     icon: "fab fa-linkedin"
     url: "https://www.linkedin.com/in/ruisun12/"
