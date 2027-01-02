@@ -17,7 +17,7 @@ links:
     url: "https://x.com/imruisun"
   - name: "LinkedIn"
     icon: "fab fa-linkedin"
-    url: "https://www.linkedin.com/in/ruisun12/"
+    url: "https://www.linkedin.com/in/imruisun/"
 ---
 
 👋 Hi, welcome to my website!
