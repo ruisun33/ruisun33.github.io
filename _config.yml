@@ -27,7 +27,7 @@ description: >-
 url: "https://hiruisun.com"
 
 github:
-  username: ruisun33
+  username: imruisun
 
 twitter:
   username: "imruisun"
@@ -37,7 +37,7 @@ social:
   email: "sunruimit@gmail.com"
   links:
     - https://x.com/imruisun
-    - https://github.com/ruisun33
+    - https://github.com/imruisun
     - https://www.linkedin.com/in/imruisun/
     - https://scholar.google.com/citations?user=83Q2zz4AAAAJ
 
@@ -97,7 +97,7 @@ theme_mode:
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: "https://github.com/ruisun33.png"
+avatar: "https://github.com/imruisun.png"
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.

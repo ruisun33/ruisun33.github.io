@@ -11,7 +11,7 @@ links:
     url: "https://scholar.google.com/citations?user=83Q2zz4AAAAJ"
   - name: "GitHub"
     icon: "fab fa-github"
-    url: "https://github.com/ruisun33"
+    url: "https://github.com/imruisun"
   - name: "X"
     icon: "fa-brands fa-x-twitter"
     url: "https://x.com/imruisun"
