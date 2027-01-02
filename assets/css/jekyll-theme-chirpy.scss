@@ -38,19 +38,39 @@ $rule: var(--rule-color);
 $measure-px: 900px;
 $gutter: 1.5rem;
 
-/* --- Palette refinements -------------------------------------------------- */
+/* --- Palette: unified blue ----------------------------------------------
+   Soft off-white background, one blue for links, AI topics and news labels,
+   teal for optimization topics. Every text/background pair below clears
+   WCAG AA (4.5:1). */
 
 @mixin palette-light {
-  --topic-blue-bg: #edf3fc;
-  --topic-blue-fg: #355c96;
-  --topic-teal-bg: #eaf5f1;
-  --topic-teal-fg: #27685d;
-  --rule-color: rgb(0 0 0 / 9%);
-  --link-color: #1e5a8a;
-  --link-underline-color: #d3dde5;
+  /* Theme surfaces and text */
+  --main-bg: #fbfbf9;
+  --card-bg: #ffffff;
+  --sidebar-bg: #fbfbf9;
+  --topbar-bg: rgb(251 251 249 / 85%);
+  --img-bg: #f1f2f4;
+  --main-border-color: #e9eaec;
+  --sidebar-border-color: #e9eaec;
+  --text-color: #2f3337;
+  --text-muted-color: #61666c;
   --heading-color: #1c1f23;
   --site-title-color: #2f3337;
-  --site-subtitle-color: #6b7075;
+  --site-subtitle-color: #61666c;
+  --rule-color: rgb(0 0 0 / 9%);
+
+  /* Accents */
+  --link-color: #2b59a8;
+  --link-underline-color: #d0dbee;
+  --topic-ai-bg: #e8effa;
+  --topic-ai-fg: #2b59a8;
+  --topic-or-bg: #e6f3f0;
+  --topic-or-fg: #1f6f64;
+  --accent-bg: #e8effa;
+  --accent-fg: #2b59a8;
+  --selection-bg: #d6e2f5;
+  --sidebar-hover-bg: rgb(43 89 168 / 8%);
+  --sidebar-active-color: #2b59a8;
 
   /* Light/dark switch. Its own entries rather than the theme's sidebar button
      vars: those were picked for a tinted rail, and on the bar the knob ends up
@@ -62,13 +82,32 @@ $gutter: 1.5rem;
 }
 
 @mixin palette-dark {
-  --topic-blue-bg: #233248;
-  --topic-blue-fg: #b2cef4;
-  --topic-teal-bg: #203a35;
-  --topic-teal-fg: #a2d7c9;
+  --main-bg: #1b1d21;
+  --card-bg: #22252a;
+  --sidebar-bg: #1b1d21;
+  --topbar-bg: rgb(27 29 33 / 85%);
+  --img-bg: #272a30;
+  --main-border-color: #30343a;
+  --sidebar-border-color: #30343a;
+  --text-color: #d4d7dc;
+  --text-muted-color: #9aa0a8;
+  --heading-color: #eceef1;
+  --site-title-color: #eceef1;
+  --site-subtitle-color: #9aa0a8;
   --rule-color: rgb(255 255 255 / 13%);
-  --link-color: #7fb6e0;
-  --link-underline-color: #3a4a57;
+
+  --link-color: #8db4f0;
+  --link-underline-color: #34425a;
+  --topic-ai-bg: #233248;
+  --topic-ai-fg: #b2cef4;
+  --topic-or-bg: #203a35;
+  --topic-or-fg: #a2d7c9;
+  --accent-bg: #233248;
+  --accent-fg: #b2cef4;
+  --selection-bg: #2e4366;
+  --sidebar-hover-bg: rgb(141 180 240 / 12%);
+  --sidebar-active-color: #b2cef4;
+
   --switch-track-bg: #33373c;
   --switch-knob-bg: #d8dade;
   --switch-knob-fg: #2b2f34;
@@ -718,9 +757,18 @@ h1.dynamic-title,
 }
 
 #landing .news-category {
-  color: var(--text-muted-color);
-  font-size: 0.9em;
+  display: inline-block;
+  margin-right: 0.35rem;
+  padding: 0.05em 0.5em;
+  border-radius: 6px;
+  background: var(--accent-bg);
+  color: var(--accent-fg);
+  font-size: 0.85em;
   white-space: nowrap;
+}
+
+::selection {
+  background: var(--selection-bg);
 }
 
 .research-visual {
@@ -740,11 +788,11 @@ h1.dynamic-title,
 }
 
 .research-row {
-  --topic-bg: var(--topic-teal-bg);
-  --topic-fg: var(--topic-teal-fg);
+  --topic-bg: var(--topic-or-bg);
+  --topic-fg: var(--topic-or-fg);
   &.research-row-ai {
-    --topic-bg: var(--topic-blue-bg);
-    --topic-fg: var(--topic-blue-fg);
+    --topic-bg: var(--topic-ai-bg);
+    --topic-fg: var(--topic-ai-fg);
   }
   display: grid;
   grid-template-columns: minmax(0, 0.8fr) minmax(0, 2fr);
