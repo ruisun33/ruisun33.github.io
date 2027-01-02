@@ -62,6 +62,7 @@ $gutter: 1.5rem;
   /* Accents */
   --link-color: #2b59a8;
   --link-underline-color: #d0dbee;
+  --link-hover-color: #1f4585;
   --topic-ai-bg: #e8effa;
   --topic-ai-fg: #2b59a8;
   --topic-or-bg: #e6f3f0;
@@ -98,6 +99,7 @@ $gutter: 1.5rem;
 
   --link-color: #8db4f0;
   --link-underline-color: #34425a;
+  --link-hover-color: #b2cef4;
   --topic-ai-bg: #233248;
   --topic-ai-fg: #b2cef4;
   --topic-or-bg: #203a35;
@@ -769,6 +771,24 @@ h1.dynamic-title,
 
 ::selection {
   background: var(--selection-bg);
+}
+
+/* Chirpy hard-codes an orange (#d2603a) in its `%link-hover` placeholder. It is
+   private to the theme module, so it can't be extended from here; these are the
+   selectors it compiles to, re-pointed at the palette. Same specificity, later
+   in the file, so this wins. */
+#page-category a:hover,
+#page-tag a:hover,
+#access-lastmod a:hover,
+.post-tail-wrapper .license-wrapper > a:hover,
+.post-edit > a:hover,
+#search-results a:hover,
+footer a:hover,
+#topbar #breadcrumb a:hover,
+.post-meta a:not([class]):hover,
+.content a:not(.img-link):hover {
+  color: var(--link-hover-color) !important;
+  border-bottom-color: var(--link-hover-color);
 }
 
 .research-visual {
